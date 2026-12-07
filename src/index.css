@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-cream: #EFE9E1;
+    --bg-espresso: #322D29;
+    --bg-maroon: #72383D;
+    --bg-taupe: #D8CFC3;
+    --border-grayline: #E2D9CE;
+  }
+
+  body {
+    font-family: "Plus Jakarta Sans", "Noto Sans Devanagari", ui-sans-serif, system-ui, -apple-system, sans-serif;
+    background-color: #EFE9E1;
+    color: #322D29;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.font-mono-num {
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+@media print {
+  aside,
+  header.mobile-header,
+  nav.mobile-bottom-nav,
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+  }
+  .print-invoice {
+    box-shadow: none !important;
+    border: none !important;
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+}

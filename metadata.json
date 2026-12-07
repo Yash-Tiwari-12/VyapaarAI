@@ -1,0 +1,6 @@
+{
+  "name": "VyapaarAI — Aapka Digital Sahayak",
+  "description": "Indian local shopkeepers ke liye smart stock, billing, hisaab, udhaar, bill photo OCR aur AI digital sahayak.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
